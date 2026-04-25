@@ -11,6 +11,7 @@ formulario.addEventListener("submit", async function(evento) {
     alert("Debe completar todos los campos");
     return;
   }
+  
 
   await fetch("/guardar", {
     method: "POST",
